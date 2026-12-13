@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<!-- HERO BANNER -->
+<section class="home-hero">
+    <div class="home-hero-inner">
+        <div class="home-hero-text">
+            <span class="home-badge">ML Analytics Platform</span>
+            <h1>Customer Churn<br><em>Prediction System</em></h1>
+            <p>
+                Identify customers at risk of leaving your business before it happens.
+                Our ensemble machine learning model gives you instant, accurate churn predictions.
+            </p>
+            <div class="home-hero-actions">
+                <a href="/predictor" class="btn-hero-primary">
+                    Start Predicting
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#features" class="btn-hero-secondary">Learn More ↓</a>
+            </div>
+        </div>
+        <div class="home-hero-visual">
+            <div class="stat-card">
+                <div class="stat-value">95%</div>
+                <div class="stat-label">Model Accuracy</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">7</div>
+                <div class="stat-label">ML Algorithms</div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-value">
+                 <h6><small>1.Random Forest<br>
+                    2.Decision Tree<br>
+                    3.Gradient Boosting<br>
+                    4.Logistic Regression<br>
+                    5.XGB Classifier<br>
+                    6.CatBoost Classifier<br>
+                    7.AdaBoost Classifier </small></h6>
+                </div>
+                <div class="stat-label">ALGORITHMS USES</div>
+            </div>
+
+
+            <div class="stat-card">
+                <div class="stat-value">19</div>
+                <div class="stat-label">Input Features</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">Real-time</div>
+                <div class="stat-label">Predictions</div>
+            </div>
+        </div>
+    </div>
+    <!-- Decorative shapes -->
+    <div class="hero-shape hero-shape-1"></div>
+    <div class="hero-shape hero-shape-2"></div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="home-features" id="features">
+    <div class="home-features-inner">
+        <div class="section-label">Why Use This Tool</div>
+        <h2 class="section-heading">Powered by Real Machine Learning</h2>
+        <p class="section-sub">Everything you need to predict and prevent customer churn — fast.</p>
+
+        <div class="feature-grid">
+            <div class="fcard fcard-blue">
+                <div class="fcard-icon">🤖</div>
+                <h3>Ensemble Model</h3>
+                <p>Combines Naive Bayes, Logistic Regression, and Random Forest for robust, high-accuracy predictions.</p>
+            </div>
+            <div class="fcard fcard-teal">
+                <div class="fcard-icon">⚡</div>
+                <h3>Instant Results</h3>
+                <p>Submit customer data and get a churn prediction in milliseconds — no batch jobs or delays.</p>
+            </div>
+            <div class="fcard fcard-violet">
+                <div class="fcard-icon">📊</div>
+                <h3>19 Features Analyzed</h3>
+                <p>From contract type to monthly charges, every key customer attribute is factored into the prediction.</p>
+            </div>
+            <div class="fcard fcard-amber">
+                <div class="fcard-icon">🔒</div>
+                <h3>Secure & Private</h3>
+                <p>All data is processed in memory only. Nothing is stored, logged, or shared with third parties.</p>
+            </div>
+            <div class="fcard fcard-rose">
+                <div class="fcard-icon">🎯</div>
+                <h3>Actionable Output</h3>
+                <p>Results come with clear retention recommendations so your team knows exactly what to do next.</p>
+            </div>
+            <div class="fcard fcard-green">
+                <div class="fcard-icon">🔄</div>
+                <h3>Unlimited Predictions</h3>
+                <p>Run as many predictions as you need. Analyze individual customers or compare multiple profiles.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="home-cta">
+    <div class="home-cta-inner">
+        <h2>Ready to reduce customer churn?</h2>
+        <p>Fill in the customer details form and get your prediction instantly.</p>
+        <a href="/predictor" class="btn-hero-primary">
+            Open Prediction Form
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none"
+                viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </div>
+</section>
+
+{% endblock %}
