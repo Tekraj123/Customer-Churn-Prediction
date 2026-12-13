@@ -22,7 +22,7 @@ def get_requirements(file_path:str) -> List[str]:
 
 
 setup(
-    name='end to end ml project',
+    name='build',
     version='0.0.1',
     author='TEKRAJ UPADHYAYA',
     author_email='tupadhyaya5@gmail.com',
